@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Privacy Policy — Setsy (Concert Passport)</title>
+<title>Privacy Policy - Setsy</title>
 <style>
   :root {
     color-scheme: light dark;
@@ -12,6 +12,7 @@
     --muted: #a3a3a3;
     --line: rgba(255,255,255,0.12);
     --link: #8ab4ff;
+    --cell: rgba(255,255,255,0.04);
   }
   @media (prefers-color-scheme: light) {
     :root {
@@ -20,6 +21,7 @@
       --muted: #55565a;
       --line: rgba(0,0,0,0.12);
       --link: #2452b8;
+      --cell: rgba(0,0,0,0.03);
     }
   }
   * { box-sizing: border-box; }
@@ -31,135 +33,432 @@
     line-height: 1.6;
   }
   main {
-    max-width: 720px;
+    max-width: 760px;
     margin: 0 auto;
-    padding: 48px 24px 96px;
+    padding: 48px 20px 96px;
   }
   h1 { font-size: 1.6rem; margin-bottom: 4px; }
-  .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 36px; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
   h2 { font-size: 1.15rem; margin-top: 40px; margin-bottom: 8px; border-top: 1px solid var(--line); padding-top: 32px; }
-  h2:first-of-type { border-top: none; padding-top: 0; }
+  h3 { font-size: 1rem; margin-top: 24px; margin-bottom: 6px; }
   p, li { color: var(--text); }
-  ul { padding-left: 1.2em; }
+  ul, ol { padding-left: 1.2em; }
   li { margin-bottom: 6px; }
   a { color: var(--link); }
-  .placeholder {
-    background: rgba(255,180,0,0.15);
-    border: 1px dashed rgba(255,180,0,0.5);
-    border-radius: 4px;
-    padding: 0 4px;
+  nav ol { columns: 2; column-gap: 32px; margin: 0; }
+  nav li { break-inside: avoid; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0 8px; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border: 1px solid var(--line); }
+  th { background: var(--cell); font-weight: 600; }
+  td:first-child { width: 32%; font-weight: 600; }
+  @media (max-width: 560px) {
+    nav ol { columns: 1; }
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { display: none; }
+    tr { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 10px; }
+    td { border: none; padding: 8px 12px; }
+    td:first-child { width: auto; padding-bottom: 0; }
   }
-  code { background: rgba(127,127,127,0.15); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Privacy Policy — Setsy (Concert Passport)</h1>
-  <p class="updated">Last updated: September 5, 2026</p>
+  <h1>Privacy Policy - Setsy</h1>
+  <p class="updated">Effective December 25, 2026</p>
 
+  <nav aria-label="Contents">
+    <ol>
+      <li><a href="#about">About this policy</a></li>
+      <li><a href="#rights">Your rights and controls</a></li>
+      <li><a href="#collect">What we collect</a></li>
+      <li><a href="#permissions">Device permissions</a></li>
+      <li><a href="#use">How we use it</a></li>
+      <li><a href="#who">Who can see it</a></li>
+      <li><a href="#notdo">What we don't do</a></li>
+      <li><a href="#retention">How long we keep it</a></li>
+      <li><a href="#security">Keeping it safe</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="about">1. About this policy</h2>
   <p>
-    Setsy ("the app", "we", "us") is a concert-logging and social app that lets
-    you track shows you've attended and connect with friends who share your
-    concert history. This policy explains what information the app collects,
-    why, and how it's handled.
+    Setsy is a concert passport made by Kept Records LLC, an Ohio limited
+    liability company ("Kept Records", "we", "us"). This policy explains what
+    personal information Setsy collects, why, who can see it, and the choices
+    you have. It applies to the Setsy iOS app and to the Setsy web pages that
+    link to it, such as invite links.
+  </p>
+  <p>
+    This policy is separate from our <a href="terms/">Terms of Use</a>, which
+    are the rules for using Setsy.
   </p>
 
-  <h2>Information we collect</h2>
-  <p>What's collected depends on how you use the app:</p>
+  <h2 id="rights">2. Your rights and controls</h2>
+  <p>
+    Some U.S. states give their residents specific privacy rights. We give the
+    same rights to everyone who uses Setsy, wherever you live. You won't be
+    treated differently for using them.
+  </p>
+  <table>
+    <thead><tr><th>Your right</th><th>How to use it</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Know what we collect</td>
+        <td>This policy describes it. For anything it doesn't answer, email us.</td>
+      </tr>
+      <tr>
+        <td>Get a copy of your data</td>
+        <td>Email us from the address on your account, or tell us your handle, and we'll send you a copy.</td>
+      </tr>
+      <tr>
+        <td>Correct your data</td>
+        <td>Change your name, handle, and photo in <strong>Settings</strong>, the gear on your passport. Edit or delete your shows and captions, and delete your comments, from the app. For anything else, email us.</td>
+      </tr>
+      <tr>
+        <td>Delete your data</td>
+        <td>Delete single shows or comments in the app, or delete your whole account from <strong>Settings &gt; Delete account</strong>. Without an account, use <strong>Settings &gt; Delete my data</strong>. See <a href="#retention">section 8</a> for what that removes.</td>
+      </tr>
+      <tr>
+        <td>Turn off permissions</td>
+        <td>Turn off camera, microphone, or notifications at any time in your iPhone's Settings app under Setsy. The app keeps working without them.</td>
+      </tr>
+      <tr>
+        <td>Appeal a decision</td>
+        <td>If we turn down a request, reply to our answer and ask us to look again.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    We answer requests within 45 days. To protect your account, we may ask
+    you to confirm a request from the email address or Apple ID you sign in
+    with. Someone you've authorized in writing may make a request for you.
+    Guests can delete their data in the app: Settings, then Delete my data.
+    That removes what Setsy stored for your guest ID on our servers and on the
+    phone. Anything a guest synced is also deleted automatically after 12
+    months without use (see section 8).
+  </p>
+
+  <h2 id="collect">3. What we collect</h2>
+
+  <h3>When you start using Setsy</h3>
+  <table>
+    <thead><tr><th>What</th><th>Details</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Guest ID</td>
+        <td>You can use Setsy without an account. When you open the app, it creates an anonymous ID with no name or email attached. Your shows are saved on your phone and also stored on our servers under that ID, so they can move with you if you create an account.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>When you create an account</h3>
+  <table>
+    <thead><tr><th>What</th><th>Details</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Sign-in details</td>
+        <td>With Sign in with Apple, we receive an identifier from Apple, the name you choose to share, and the email Apple shares with us, which can be a private relay address if you choose Hide My Email. With email sign-in, we receive the email address you enter so we can send you a sign-in link.</td>
+      </tr>
+      <tr>
+        <td>Profile</td>
+        <td>The handle and display name you choose, and a profile photo if you add one.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>When you use Setsy</h3>
+  <table>
+    <thead><tr><th>What</th><th>Details</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Shows</td>
+        <td>The shows you log: artist, venue, city, date, and any caption or details you add. For a private event you host, its name, place, date, and time, and the message you send if you cancel it.</td>
+      </tr>
+      <tr>
+        <td>Private event photos</td>
+        <td>If you host a private event and add a cover photo, it's uploaded to our servers so the event's guests can see it. Only the host and the guests can view it. The copy we upload doesn't include where the photo was taken.</td>
+      </tr>
+      <tr>
+        <td>Festivals</td>
+        <td>The festivals and sets you add to your lineup. If you add a festival Setsy doesn't have, add an artist to a lineup, or fill in set times, those details become part of a festival page everyone can see. We keep a private record of which account added a festival.</td>
+      </tr>
+      <tr>
+        <td>Artists you follow</td>
+        <td>The artists you follow, so their upcoming shows can appear in the app. Only you can see who you follow.</td>
+      </tr>
+      <tr>
+        <td>Social activity</td>
+        <td>Friend requests you send and accept, comments and replies you post, comments you like, and invites you send or receive and how you answer them.</td>
+      </tr>
+      <tr>
+        <td>Safety</td>
+        <td>People you block, and reports you send. A report keeps a copy of what you reported, as it was at the time, so it can be reviewed even if it's edited or deleted later. If we act on a report, we keep a record of what we did.</td>
+      </tr>
+      <tr>
+        <td>Usage limits</td>
+        <td>To prevent spam and abuse, we count how often an account or guest ID searches for people, checks a private event's name, and refreshes concert listings. We don't keep what you searched for. We also record that a notification was sent, who caused it, who it went to, and when.</td>
+      </tr>
+      <tr>
+        <td>Notifications</td>
+        <td>If you allow notifications, a push token that lets us send a notification to your phone.</td>
+      </tr>
+      <tr>
+        <td>Technical data</td>
+        <td>Like most online services, our hosting provider records technical details when the app connects, such as IP address, request times, and error information. We use these to keep the service running and secure.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>What stays on your phone</h3>
+  <p>
+    Photos and videos you capture or choose for a share card are put together
+    on your phone and are not uploaded to us. If you save or post a share card
+    to another app, that app's privacy policy applies to the copy you post.
+    Your home city and the genres you pick are saved on your phone only. To
+    show concerts near you, the app asks our servers for listings in that
+    city's area. We don't save which area you asked about with your account or
+    guest ID.
+  </p>
+
+  <h3>From other companies</h3>
+  <p>
+    If you use Sign in with Apple, Apple sends us the details described above.
+    We don't buy or receive information about you from data brokers,
+    advertisers, or anyone else.
+  </p>
+
+  <h2 id="permissions">4. Device permissions</h2>
+  <p>Setsy only asks for a permission when you use the feature that needs it.</p>
+  <table>
+    <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Photos</td>
+        <td>To choose a profile photo, or a photo or video for a share card or private event. Setsy uses Apple's photo picker, so it only receives what you pick and can't see the rest of your library.</td>
+      </tr>
+      <tr>
+        <td>Camera and microphone</td>
+        <td>To take a profile photo, or to record a clip at a show for a share card. The clip stays on your phone.</td>
+      </tr>
+      <tr>
+        <td>Notifications</td>
+        <td>To tell you about friend requests, invites, replies to your comments, and private events that are cancelled.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Setsy does not use your location, contacts, or advertising identifier.</p>
+  <p>
+    The App Store version of Setsy doesn't read your clipboard. Some earlier
+    TestFlight beta versions check it once, the first time you open the app,
+    for an invite code, and iOS asks you first. When you tap the button on a
+    show invite page, the page may copy that invite's code to your clipboard.
+  </p>
+
+  <h2 id="use">5. How we use it</h2>
+  <table>
+    <thead><tr><th>Purpose</th><th>What we use</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Run Setsy: keep your passport, sync your shows, and show them to the people you choose</td>
+        <td>Guest ID, sign-in details, profile, shows</td>
+      </tr>
+      <tr>
+        <td>Connect you with friends, invites, and comments</td>
+        <td>Profile, shows, social activity</td>
+      </tr>
+      <tr>
+        <td>Send notifications you've turned on</td>
+        <td>Push token, social activity</td>
+      </tr>
+      <tr>
+        <td>Show stats built from many people's logs, such as how many people logged a show, and shared festival lineups and set times, without naming anyone</td>
+        <td>Shows, festivals</td>
+      </tr>
+      <tr>
+        <td>Show upcoming concerts near your home city and from artists you follow</td>
+        <td>Artists you follow, and the city area your phone asks for</td>
+      </tr>
+      <tr>
+        <td>Find and fix bugs, keep Setsy secure, and stop abuse</td>
+        <td>All of the above, plus usage limits and technical data</td>
+      </tr>
+      <tr>
+        <td>Review reports and enforce our <a href="terms/">Terms of Use</a>. Comments, handles, display names, and the names of private events and festivals are checked automatically against a list of words we don't allow, and a post that uses one is refused. A person reviews every report, and only a person suspends an account.</td>
+        <td>Profile, shows, social activity, safety</td>
+      </tr>
+      <tr>
+        <td>Answer your messages and requests</td>
+        <td>Sign-in details and whatever you send us</td>
+      </tr>
+      <tr>
+        <td>Meet legal obligations and protect people's safety</td>
+        <td>Whatever the situation requires</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="who">6. Who can see it</h2>
+
+  <h3>Other Setsy users</h3>
+  <table>
+    <thead><tr><th>Who</th><th>What they can see</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Anyone using Setsy, with or without an account</td>
+        <td>Comments you post on a public show, with your handle, display name, and profile photo. How many people logged a show, and festival details people added, without names.</td>
+      </tr>
+      <tr>
+        <td>Anyone with an account</td>
+        <td>Your handle, display name, and profile photo, which they can find by searching for your handle or name. Nobody can see who you've blocked or reported.</td>
+      </tr>
+      <tr>
+        <td>Your friends</td>
+        <td>Your passport: the shows you've logged or are going to, and their captions. If you're going to a private event they weren't invited to, they only see that you're going to a private event and the date.</td>
+      </tr>
+      <tr>
+        <td>Guests of a private event</td>
+        <td>The event's details, its cover photo and comments, and everyone else on the guest list. If the host deletes their account, a past event and its photo stay with its guests.</td>
+      </tr>
+      <tr>
+        <td>Anyone with an invite link you share</td>
+        <td>The link itself holds what the invite page shows: your handle, or your name with the show's artist, venue, city, and date. A link to a private event holds only your name and the date.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Your profile photo is stored at a web address that isn't secret, so
+    anyone who has that address can view the photo, even outside the app.
+  </p>
+
+  <p>
+    If either of you blocks the other, neither of you sees the other in Setsy.
+  </p>
+
+  <h3>Companies that help us run Setsy</h3>
+  <table>
+    <thead><tr><th>Who</th><th>What and why</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Supabase</td>
+        <td>Hosts our database, sign-in, and file storage. Holds the data described in section 3.</td>
+      </tr>
+      <tr>
+        <td>Resend</td>
+        <td>Delivers the sign-in emails we send. Receives your email address and the email itself.</td>
+      </tr>
+      <tr>
+        <td>Expo and Apple</td>
+        <td>Deliver push notifications. They receive your push token and the notification text.</td>
+      </tr>
+      <tr>
+        <td>GitHub</td>
+        <td>Hosts Setsy's web pages, such as this one and invite pages. Receives your IP address and the address of the page you open, which for an invite link includes the details in the link.</td>
+      </tr>
+      <tr>
+        <td>Apple</td>
+        <td>Provides Sign in with Apple, and distributes the app through the App Store under Apple's own privacy policy.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    We only share your information with companies that protect it at least as
+    well as this policy and Apple's App Store rules require. Supabase, Resend,
+    and Expo may only use it to provide their service to us. Apple and GitHub
+    handle what they receive under their own privacy policies.
+  </p>
+
+  <h3>Artist photos from Deezer</h3>
+  <p>
+    Setsy shows artist photos from Deezer, a music streaming service. Whenever
+    the app needs an artist's photo, for example when you log a show or search
+    for an artist, your phone sends the artist's name straight to Deezer,
+    downloads the matching photo, and saves a copy on your phone. Like any
+    website your phone connects to, Deezer also receives your IP address and
+    basic device details, such as your iOS version.
+  </p>
+  <p>
+    We never send Deezer your name, email, or account. Deezer isn't a company
+    we've hired to handle your information, so what it receives is covered by
+    Deezer's own privacy policy, not this one. We don't store artist photos on
+    our servers.
+  </p>
+
+  <h3>Concert listings from Ticketmaster</h3>
+  <p>
+    Upcoming concerts in the app come from Ticketmaster. Our servers ask
+    Ticketmaster for listings by region, never with anything about you. If you
+    tap through to buy tickets, Ticketmaster's website opens and its own
+    privacy policy applies there.
+  </p>
+
+  <h3>Other cases</h3>
+  <p>
+    We may share information when we believe in good faith that the law
+    requires it, such as a valid subpoena or court order, or when it's needed
+    to protect someone from serious harm. If Kept Records or Setsy is ever sold
+    or merged, your information may move to the new owner, who must keep
+    following this policy or tell you before changing it.
+  </p>
+
+  <h2 id="notdo">7. What we don't do</h2>
   <ul>
-    <li>
-      <strong>Account identity.</strong> If you sign in with Apple, we receive
-      the identifier Apple provides (which may be a private relay email
-      address if you choose to hide your email) and, optionally, your name if
-      you share it during sign-in. If you sign in with email instead, we
-      collect the email address you enter to send a one-time sign-in link.
-    </li>
-    <li>
-      <strong>Profile information you choose to add.</strong> A handle
-      (username) and display name you pick after creating an account.
-    </li>
-    <li>
-      <strong>Content you create.</strong> Shows you log — artist, venue,
-      city, date, genre, event type, and any notes or photos you attach —
-      plus friend connections (requests sent, accepted, or declined).
-    </li>
-    <li>
-      <strong>Local, on-device data.</strong> Before you create a permanent
-      account, the app works from a temporary anonymous session so you can
-      start logging shows immediately. That data lives in local storage on
-      your device and is only sent to our servers once you sign in with Apple
-      or email.
-    </li>
+    <li>We don't sell your personal information or share it for advertising.</li>
+    <li>We don't show ads, and Setsy contains no advertising or analytics SDKs.</li>
+    <li>We don't track you across other companies' apps or websites.</li>
+    <li>We don't use your information to make automated decisions with legal or similarly significant effects on you.</li>
   </ul>
   <p>
-    We do <strong>not</strong> access your camera, photo library, contacts,
-    or precise device location. Venue coordinates shown in the app come from
-    a public venue/artist lookup, not from your device's GPS.
+    Because we don't track you across sites or apps, there's nothing for a
+    browser "Do Not Track" signal or a Global Privacy Control signal to turn
+    off. Either way, we treat you as opted out.
   </p>
 
-  <h2>How we use information</h2>
+  <h2 id="retention">8. How long we keep it</h2>
   <ul>
-    <li>To operate your account and sync your logged shows across sessions.</li>
-    <li>To show your shows and profile to friends you've connected with, and vice versa.</li>
-    <li>To let you find and add friends by handle.</li>
-  </ul>
-  <p>
-    We do not use your information for advertising, and we do not sell or
-    share it with data brokers or ad networks. The app does not include any
-    third-party analytics or advertising SDKs.
-  </p>
-
-  <h2>Third parties we use to run the app</h2>
-  <ul>
-    <li>
-      <strong>Supabase</strong> — our backend provider. Account data, logged
-      shows, and friend connections are stored in a Supabase-hosted database
-      on our behalf, protected by row-level security so each account can only
-      access its own data (and, for shows/profile, data explicitly shared via
-      an accepted friend connection).
-    </li>
-    <li>
-      <strong>Deezer</strong> — a public music API we query by artist name to
-      fetch artist photos for your logged shows. We only send the artist name;
-      no account or personal information is sent to Deezer.
-    </li>
+    <li><strong>While your account exists.</strong> We keep your profile, shows, and social activity until you delete them or your account.</li>
+    <li><strong>When you delete something.</strong> A photo you remove is deleted from our servers. A show or comment you delete disappears right away and is erased from our servers within a day, along with any comments you had on that show. The short delay is what lets you undo deleting a show.</li>
+    <li><strong>When you delete your account.</strong> We remove your profile and photo, sign-in details, logged shows, comments and likes, invites, friend connections, artists you follow, people you blocked, reports you sent, and push tokens, and the app clears what it stored on your phone. If you used Sign in with Apple, we also ask Apple to disconnect Setsy from your Apple ID. Replies other people posted under your comments are removed along with them.</li>
+    <li><strong>What stays after you delete your account.</strong> A private event you host is handed to a co-host if it has one. If not, an upcoming event is cancelled for its guests, and a past one stays in their passports with its cover photo. Either way your name comes off it, but we keep the event's own record. Festivals and set times you added stay, without your name. If someone reported you, the report and our record of what we did about it may stay. The usage counts described in section 3 may also stay, under a random ID that no longer leads to an account.</li>
+    <li><strong>Guests.</strong> If you use Setsy without an account, what's stored on our servers under your guest ID is deleted after 12 months with no use. If you open the app again later, your shows are still on your phone and are saved again under a new guest ID.</li>
+    <li><strong>Technical data</strong> is kept for a short time by our hosting provider and then deleted automatically.</li>
+    <li><strong>Exceptions.</strong> We may keep specific information longer if the law requires it, if it's part of a safety report or a moderation record, or if we need it for a legal claim. Copies someone else saved or posted outside Setsy are outside our control.</li>
   </ul>
 
-  <h2>Data retention and deletion</h2>
+  <h2 id="security">9. Keeping it safe</h2>
   <p>
-    You can permanently delete your account at any time from
-    <strong>Settings → Delete account</strong> inside the app. This removes
-    your profile, logged shows, and friend connections from our servers, and
-    clears the data stored locally on your device.
+    Data travels encrypted between the app and our servers. Your sign-in
+    session is kept in your iPhone's secure Keychain. On our servers,
+    database access rules decide row by row who can read what, so other
+    users only ever receive what section 6 describes. No system is completely
+    secure, so please tell us right away if you think your account has been
+    misused.
   </p>
 
-  <h2>Security</h2>
+  <h2 id="children">10. Children</h2>
   <p>
-    Data in transit is encrypted (HTTPS/TLS). Sign-in credentials and session
-    tokens are stored using your device's secure keychain storage, not
-    ordinary app storage. Server-side access controls (row-level security)
-    ensure your account data is only readable by you and, where you've
-    explicitly connected, your accepted friends.
+    Setsy isn't meant for children under 13, and we don't knowingly collect
+    personal information from them. Users from 13 to 17 need a parent's or
+    guardian's permission. If you believe a child under 13 has given us
+    personal information, contact us and we'll delete it.
   </p>
 
-  <h2>Children's privacy</h2>
+  <h2 id="changes">11. Changes to this policy</h2>
   <p>
-    Setsy is not directed at children under 13, and we do not knowingly collect
-    information from children under 13. If you believe a child has provided
-    us with personal information, contact us at the address below and we will
-    delete it.
+    When we change this policy, we'll update the effective date above. For
+    significant changes, we'll also let you know in the app or by email before
+    they take effect.
   </p>
 
-  <h2>Changes to this policy</h2>
+  <h2 id="contact">12. Contact us</h2>
   <p>
-    If this policy changes, we'll update the "Last updated" date above. We
-    encourage you to review this page periodically.
+    Questions, requests, or concerns about your privacy:
   </p>
-
-  <h2>Contact us</h2>
   <p>
-    Questions about this policy or your data? Contact us at
-    <a href="mailto:sakuros152@gmail.com">sakuros152@gmail.com</a>.
+    Kept Records LLC<br />
+    <a href="mailto:admin@keptrecords.com">admin@keptrecords.com</a>
   </p>
 </main>
 </body>
